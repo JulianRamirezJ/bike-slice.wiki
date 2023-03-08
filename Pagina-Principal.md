@@ -20,6 +20,6 @@ Enlaces
 
   Entregable: https://github.com/JulianRamirezJ/bike-slice/wiki/Entregable
 
-  Guía de estilo: https://github.com/JulianRamirezJ/bike-slice/wiki/Estilo
+  Guía de estilo: https://github.com/JulianRamirezJ/bike-slice/wiki/Gu%C3%ADa-de-Estilo
 
   Reglas de Programación: https://github.com/JulianRamirezJ/bike-slice/wiki/Reglas-de-Programaci%C3%B3n

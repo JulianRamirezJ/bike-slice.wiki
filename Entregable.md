@@ -1,5 +1,12 @@
-Welcome to the bike-slice wiki!
+Entregable bike-slice
 
-Julian Andres Ramirez Jimenez - Samuel David Villegas Bedoya - Julian Giraldo Perez
+1. Logo 
 
-Basic description of the proyect
+
+2. Modelo verbal definitivo
+
+
+3. Diagrama de clases
+
+
+4. Diagrama de arquitectura 

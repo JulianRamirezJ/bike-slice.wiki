@@ -27,4 +27,4 @@ Reglas de programación:
 
 12. Utilize lang para los textos en pantalla.
 
-13. En todos los archivos que edite o haga algo, ponga su nombre en la parte de arriba como un comentario.
+13. En todos los archivos que edite o cree, ponga su nombre en la parte de arriba como un comentario.

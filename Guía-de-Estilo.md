@@ -9,3 +9,4 @@ pint y que este arregle los estilos de su código siga los pasos a continuación
       
 Este comando hará que pint arregle los estilos de su código, con lo
       que ahora si podrá hacer su commit
+

@@ -22,4 +22,4 @@ Enlaces
 
   Guía de estilo: https://github.com/JulianRamirezJ/bike-slice/wiki/Estilo
 
-  Reglas de Programación: https://github.com/JulianRamirezJ/bike-slice/wiki/Reglas
+  Reglas de Programación: https://github.com/JulianRamirezJ/bike-slice/wiki/Reglas-de-Programaci%C3%B3n

@@ -4,3 +4,7 @@ Julian Andres Ramirez Jimenez - Samuel David Villegas Bedoya - Julian Giraldo Pe
 
 Basic description of the proyect
 
+
+
+Enlaces
+  Entregable: https://github.com/JulianRamirezJ/bike-slice/wiki/Entregable

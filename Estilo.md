@@ -1,4 +1,3 @@
-##Guía de estilo
 
 A continuación se especifica la guía de estilo, tenga en cuenta esto antes de hacer cualquier commit.
 

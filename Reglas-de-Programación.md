@@ -7,7 +7,7 @@ Reglas de programación:
 
 2. Toda ruta debe estar asociada a un controlador.
  
-3. Toda vista debe extender del layout app, o del secondary app.#Not confirmed
+3. Siempre llame a los métodos del modelo con '()' al final para que se entienda que es un método. 
  
 4. Todas las vistas deben ser Blade.
  
@@ -19,7 +19,8 @@ Reglas de programación:
 
 8. Dentro de las clases definir siempre el fillable.
 
-9. Para crear y eliminar campos de la BD, hágalo con el create y destroy. 
+9. Para crear y eliminar campos de la BD, hágalo con el create y destroy. A excepción de un caso
+   en el que sea necesario pasar por los setters.
 
 10. Las validaciones de formularios se deben hacer en el modelo.
 
@@ -31,5 +32,3 @@ Reglas de programación:
 
 14.Cuando necesite obtener de una clase un atributo no primitivo, cree en el modelo un metodo que permita
     accederlo.
-
-15. Siempre llame a los métodos del modelo con '()' al final para que se entienda que es un método. 

@@ -25,6 +25,11 @@ Reglas de programación:
 
 11. Para enviar datos a la vista siempre hágalo con un arreglo asociativo llamado '$viewData'.
 
-12. Utilize lang para los textos en pantalla.
+12. Utilize lang para los textos en pantalla. Inicialmente se trabajará en inglés y en español
 
-13. En todos los archivos que edite o cree, ponga su nombre en la parte de arriba como un comentario.
+13. Haga uso de getters para acceder a atributos de cualquier objeto.
+
+14.Cuando necesite obtener de una clase un atributo no primitivo, cree en el modelo un metodo que permita
+    accederlo.
+
+15. Siempre llame a los métodos del modelo con '()' al final para que se entienda que es un método. 

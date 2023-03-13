@@ -7,6 +7,6 @@ Entregable bike-slice
 
 
 # 3. Diagrama de clases
-
+[Enlace](https://eafit-my.sharepoint.com/:i:/g/personal/sdvillegab_eafit_edu_co/EUcyqt8xyGdKv8ukWinAir4BN9xLwcJNf0auLhqlVM63Aw?e=dBjxUR)
 
 # 4. Diagrama de arquitectura 

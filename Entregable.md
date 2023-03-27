@@ -6,12 +6,12 @@ Entregable bike-slice
 
 # 2. Modelo verbal definitivo
 
-Bike Slice es un proyecto enfocado en crear una tienda de bicicletas que le permitirá a los administradores
-y dueños de tiendas de bicicletas digitalizar su tienda. Esto gracias a que podrán dar a conocer su marca y ofrecer sus 
-productos a través de una vistosa aplicación web, que les permitirá publicar sus bicicletas con su información básica y 
-venderlas. De igual modo podrán publicar y vender partes de las bicicletas. Por otro lado este proyecto beneficia en gran
-medida a los clientes de la tienda, ya que podrán comprar bicicletas, partes en incluso armar sus propias bicicletas a partir de
-ciertas partes.
+Bike Slice es un proyecto enfocado en crear una tienda de bicicletas que beneficiará a los dueños y clientes
+de tiendas ciclísticas. Este proyecto le permitirá a los administradores y dueños de tiendas de bicicletas digitalizar 
+su tienda. Esto gracias a que podrán dar a conocer su marca y ofrecer sus productos a través de una vistosa aplicación web, 
+que les permitirá publicar las bicicletas con su información básica y de igual forma venderlas. Por otro lado los administradores
+podrán publicar y vender partes de las bicicletas. De igual modo este proyecto beneficia en gran medida a los clientes de la tienda
+de bicicletas, ya que podrán comprar bicicletas y partes e incluso armar sus propias bicicletas a partir de las partes.
 Bike Slice es la siguiente generación de tiendas de bicicletas.
 
 # 3. Diagrama de clases

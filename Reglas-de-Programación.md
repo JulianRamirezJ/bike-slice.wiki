@@ -26,7 +26,7 @@ Reglas de programación:
 
 11. Para enviar datos a la vista siempre hágalo con un arreglo asociativo llamado '$viewData'.
 
-12. Utilize lang para los textos en pantalla. Inicialmente se trabajará en inglés y en español
+12. Utilize lang para los textos en pantalla. Inicialmente se trabajará en inglés, español y frances.
 
 13. Haga uso de getters para acceder a atributos de cualquier objeto.
 

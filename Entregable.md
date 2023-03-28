@@ -18,3 +18,5 @@ Bike Slice es la siguiente generación de tiendas de bicicletas.
 ![image](https://user-images.githubusercontent.com/50517423/224854795-214470ba-74de-4bd8-b95c-2696fbf38342.png)
 
 # 4. Diagrama de arquitectura 
+
+![ArchitectureDiagrampng](https://user-images.githubusercontent.com/57159295/228353850-be7d0fb6-bb08-4654-9f85-b9e31a3b826e.png)

@@ -1,7 +1,7 @@
 A continuación se listan las reglas que debe seguir al desarrollar los diferentes elementos del proyecto. Todos los commits
 serán revisados verificando que se cumplan estas reglas, el incumplimiento de alguna de estas reglas llevará a que no se acepten.
 
-Reglas de programación:
+Reglas para controladores:
 
 1. Nunca haga un echo en un controlador. 
 

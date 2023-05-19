@@ -41,5 +41,5 @@ Reglas para Modelos
 
 3. Las validaciones de formularios se deben hacer en el modelo.
 
-4.Cuando necesite obtener de una clase un atributo no primitivo, cree en el modelo un metodo que permita
+4. Cuando necesite obtener de una clase un atributo no primitivo, cree en el modelo un metodo que permita
     accederlo.

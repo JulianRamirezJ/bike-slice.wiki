@@ -8,27 +8,38 @@ Reglas para controladores:
 2. Toda ruta debe estar asociada a un controlador.
  
 3. Siempre llame a los métodos del modelo con '()' al final para que se entienda que es un método. 
- 
-4. Todas las vistas deben ser Blade.
- 
-5. Nunca abra y cierre php dentro de las vistas, solo puede usar blade.
 
-6. Para mandar mensajes de estado se debe hacer con "return back()->with('')".
+4. Para mandar mensajes de estado se debe hacer con "return back()->with('')".
 
-7. Siempre documentar las clases con sus respectivos atributos.
-
-8. Dentro de las clases definir siempre el fillable.
-
-9. Para crear y eliminar campos de la BD, hágalo con el create y destroy. A excepción de un caso
+5. Para crear y eliminar campos de la BD, hágalo con el create y destroy. A excepción de un caso
    en el que sea necesario pasar por los setters.
 
-10. Las validaciones de formularios se deben hacer en el modelo.
+6. Para enviar datos a la vista siempre hágalo con un arreglo asociativo llamado '$viewData'.
 
-11. Para enviar datos a la vista siempre hágalo con un arreglo asociativo llamado '$viewData'.
+7. Utilize lang para los textos en pantalla. Inicialmente se trabajará en inglés, español y frances.
 
-12. Utilize lang para los textos en pantalla. Inicialmente se trabajará en inglés, español y frances.
+ 
+Reglas para las vistas
 
-13. Haga uso de getters para acceder a atributos de cualquier objeto.
+1. Todas las vistas deben ser Blade.
+ 
+2. Nunca abra y cierre php dentro de las vistas, solo puede usar blade.
 
-14.Cuando necesite obtener de una clase un atributo no primitivo, cree en el modelo un metodo que permita
+3. Siempre llame a los métodos del modelo con '()' al final para que se entienda que es un método.
+
+4. Para obtener datos nunca llame directamente a un atributo, debe llamar getters.
+
+5. Utilize lang para los textos en pantalla. Inicialmente se trabajará en inglés, español y frances.
+ 
+
+
+Reglas para Modelos
+
+1. Siempre documentar las clases con sus respectivos atributos.
+
+2. Dentro de las clases definir siempre el fillable.
+
+3. Las validaciones de formularios se deben hacer en el modelo.
+
+4.Cuando necesite obtener de una clase un atributo no primitivo, cree en el modelo un metodo que permita
     accederlo.
